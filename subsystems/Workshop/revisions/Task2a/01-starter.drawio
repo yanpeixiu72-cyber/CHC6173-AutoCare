@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="29.6.1" pages="1">
+  <diagram id="task2a-starter" name="Task 2(a) - Workshop starter">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Task 2(a) — AutoCare-Workshop" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;">
+          <mxGeometry x="55" y="30" width="1490" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Architecture working template • Interface contracts and connectors to be completed" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=15;fontColor=#64748b;">
+          <mxGeometry x="55" y="78" width="1490" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="Client Side" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#8b98a8;strokeWidth=1.3;fillColor=#f8fafc;align=left;verticalAlign=top;spacingTop=12;spacingLeft=16;fontSize=17;fontStyle=1;">
+          <mxGeometry x="55" y="125" width="1490" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="cloud" value="Cloud Side — Workshop services" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#8b98a8;strokeWidth=1.3;fillColor=#f8fafc;align=left;verticalAlign=top;spacingTop=12;spacingLeft=16;fontSize=17;fontStyle=1;">
+          <mxGeometry x="55" y="340" width="1490" height="435" as="geometry" />
+        </mxCell>
+        <mxCell id="external" value="External Interfaces — reserved" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;dashed=1;dashPattern=8 5;strokeColor=#94a3b8;fillColor=#ffffff;align=left;verticalAlign=top;spacingTop=14;spacingLeft=16;fontSize=17;fontStyle=1;fontColor=#64748b;">
+          <mxGeometry x="55" y="805" width="1490" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard" value="«component»&lt;br&gt;&lt;b&gt;Workshop Dashboard&lt;/b&gt;" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#222222;strokeWidth=1.5;fillColor=#ffffff;align=center;verticalAlign=middle;fontSize=17;">
+          <mxGeometry x="650" y="185" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard-glyph" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;shape=component;strokeColor=#222222;fillColor=#ffffff;strokeWidth=1;">
+          <mxGeometry x="921" y="195" width="20" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="task-iface" value="«interface»&lt;br&gt;&lt;b&gt;[Interface name]&lt;/b&gt;&lt;hr&gt;[Operations / parameters]" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#64748b;strokeWidth=1.3;dashed=1;fillColor=#ffffff;align=center;verticalAlign=middle;fontSize=15;fontColor=#64748b;">
+          <mxGeometry x="90" y="405" width="290" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="task" value="«component»&lt;br&gt;&lt;b&gt;Task Management Service&lt;/b&gt;" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#222222;strokeWidth=1.5;fillColor=#ffffff;align=center;verticalAlign=middle;fontSize=17;">
+          <mxGeometry x="90" y="635" width="290" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="task-glyph" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;shape=component;strokeColor=#222222;fillColor=#ffffff;strokeWidth=1;">
+          <mxGeometry x="351" y="645" width="20" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="repair-iface" value="«interface»&lt;br&gt;&lt;b&gt;[Interface name]&lt;/b&gt;&lt;hr&gt;[Operations / parameters]" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#64748b;strokeWidth=1.3;dashed=1;fillColor=#ffffff;align=center;verticalAlign=middle;fontSize=15;fontColor=#64748b;">
+          <mxGeometry x="455" y="405" width="290" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="repair" value="«component»&lt;br&gt;&lt;b&gt;Repair Management Service&lt;/b&gt;" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#222222;strokeWidth=1.5;fillColor=#ffffff;align=center;verticalAlign=middle;fontSize=17;">
+          <mxGeometry x="455" y="635" width="290" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="repair-glyph" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;shape=component;strokeColor=#222222;fillColor=#ffffff;strokeWidth=1;">
+          <mxGeometry x="716" y="645" width="20" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="parts-iface" value="«interface»&lt;br&gt;&lt;b&gt;[Interface name]&lt;/b&gt;&lt;hr&gt;[Operations / parameters]" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#64748b;strokeWidth=1.3;dashed=1;fillColor=#ffffff;align=center;verticalAlign=middle;fontSize=15;fontColor=#64748b;">
+          <mxGeometry x="820" y="405" width="290" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="parts" value="«component»&lt;br&gt;&lt;b&gt;Parts Request Service&lt;/b&gt;" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#222222;strokeWidth=1.5;fillColor=#ffffff;align=center;verticalAlign=middle;fontSize=17;">
+          <mxGeometry x="820" y="635" width="290" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="parts-glyph" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;shape=component;strokeColor=#222222;fillColor=#ffffff;strokeWidth=1;">
+          <mxGeometry x="1081" y="645" width="20" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="auth-iface" value="«interface»&lt;br&gt;&lt;b&gt;[Interface name]&lt;/b&gt;&lt;hr&gt;[Operations / parameters]" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#64748b;strokeWidth=1.3;dashed=1;fillColor=#ffffff;align=center;verticalAlign=middle;fontSize=15;fontColor=#64748b;">
+          <mxGeometry x="1185" y="405" width="290" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" value="«component»&lt;br&gt;&lt;b&gt;Authentication Service&lt;/b&gt;" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;rounded=0;strokeColor=#222222;strokeWidth=1.5;fillColor=#ffffff;align=center;verticalAlign=middle;fontSize=17;">
+          <mxGeometry x="1185" y="635" width="290" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="auth-glyph" value="" vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;shape=component;strokeColor=#222222;fillColor=#ffffff;strokeWidth=1;">
+          <mxGeometry x="1446" y="645" width="20" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="external-note" value="Leave empty until cross-subsystem contracts have been agreed." vertex="1" parent="1" style="fontFamily=Arial;fontColor=#222222;html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=15;fontColor=#64748b;">
+          <mxGeometry x="80" y="860" width="1400" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
